@@ -5,7 +5,7 @@ Here you can download .jdk and .jre files for corresponding version of operation
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 2. To launch the program from command line it is necessary to add a new environmental variable for current user.
-Go to Control **Panel\System and Security\System\**. Open **Advanced System Properties** link. Go to **Advanced **tab.
+Go to Control Panel\System and Security\System\. Open **Advanced System Properties** link. Go to **Advanced** tab.
 Click on **Environmental Variables** button.
 
 * Variable name: PATH
