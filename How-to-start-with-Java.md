@@ -9,6 +9,6 @@ Variable value: the path to .jdk bin folder
  
 3.	To run the file from command line:
 Enter the following command **javac + filename.java** -> the file with.class extension created.
-Enter сщььфтв **java + name without extension** -> the output is in console.
+Enter **java + name without extension** -> the output is in console.
  
 
