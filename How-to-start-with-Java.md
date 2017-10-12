@@ -4,7 +4,11 @@ Java Introduction
 Here you can download .jdk and .jre files for corresponding version of operation system. http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 2.	To launch the program from command line it is necessary to add a new environmental variable for current user.
-Go to _Control Panel\System and Security\System\Advanced system Properties\Advanced\Environmental Variables_
+Go to _Control Panel\System and Security\System\_
+Open Advanced system Properties link 
+Go to Advanced tab 
+Click on Environmental Variables button
+
 Variable name: PATH
 Variable value: the path to .jdk bin folder (bin folder is located: _c:\Program Files\Java\jdk{version}\bin _)
  
