@@ -18,5 +18,5 @@ Click on **Environmental Variables** button.
 Enter the following command **javac + filename.java** -> the file with.class extension created.
 Enter **java + name without extension** -> the output is in console.
  
-4. Для того чтобы писать код нужно скачать IntellJ IDEA. (Community version is free).
+4. To write the code, please install IntellJ IDEA. (Community version is free).
 Link - https://www.jetbrains.com/idea/
